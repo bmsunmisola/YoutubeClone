@@ -10,7 +10,7 @@ export const get_popular_videos = async () => {
             chart: "mostPopular",
             regionCode: "NG",
             maxResults: 100,
-            key: "AIzaSyCmpumZE2pz-Vk8vTlB_5jWNBHc8pyEvDs"
+            key: "AIzaSyAkIXto0r868gXLkFGQCFNpxI7VzJm5PV8"
         }
       });
      return response.data.items

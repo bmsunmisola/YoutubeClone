@@ -30,6 +30,8 @@ const Rightvideo = () => {
           ))}
         </div>
 
+        
+
         <div className="videosugg">
           <video src={Video2} className='videosus'controls></video>
           <div  style={{ width: '60%',  }}>

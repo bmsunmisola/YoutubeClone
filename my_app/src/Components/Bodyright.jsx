@@ -74,7 +74,7 @@ const Bodyright = () => {
                 </div>
               </div>
             </div>
-           </Link>
+           </Link> 
 
           ))}
         </div>
